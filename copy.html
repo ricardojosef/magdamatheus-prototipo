@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[COPY / WIREFRAME] Magda Matheus | Psicóloga especializada em Dor Crônica e Fibromialgia</title>
+<meta name="description" content="Psicóloga e anestesiologista. Cuidado integral da dor crônica e da fibromialgia e terapia EMDR. Atendimento presencial em Goiânia e online para adolescentes e adultos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/*
+  WIREFRAME — só estrutura, tipografia e layout. Sem cores (apenas preto, branco e cinzas).
+  Fontes definitivas: Cormorant Garamond (títulos, destaque em itálico) · Jost (texto) · Pinyon Script (assinatura).
+  Cada <section> tem uma etiqueta .wf-tag com o nº da seção, o objetivo e as imagens previstas.
+*/
+:root{--k:#111;--g7:#444;--g5:#777;--g3:#bbb;--g2:#ddd;--g1:#f1f1f1;--w:#fff;
+  --serif:'Playfair Display',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--script:'Pinyon Script',cursive;
+  --max:1200px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-weight:400;color:var(--k);background:var(--w);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1 em,h2 em,blockquote em{font-style:italic;font-weight:400;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:6px;text-decoration-thickness:1px}
+p{margin:0}
+a{color:inherit}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+section{position:relative;padding:110px 0;border-bottom:1px dashed var(--g3)}
+.alt{background:var(--g1)}
+.dark{background:#222;color:var(--w)}
+.dark .eyebrow,.dark p{color:#ddd}
+
+/* etiquetas do wireframe */
+.wf-tag{position:absolute;top:14px;left:14px;z-index:5;font:500 11px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;
+  background:var(--k);color:var(--w);padding:6px 10px;max-width:520px}
+.wf-tag b{font-weight:600}
+.todo{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.05em;border:1.5px dashed currentColor;padding:4px 7px;margin-left:4px;text-transform:uppercase}
+
+/* placeholders de imagem com avatar */
+.ph{position:relative;background:var(--g2);border:1.5px dashed var(--g5);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.ph::before{content:"";position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 240'%3E%3Ccircle cx='100' cy='88' r='42' fill='%23999'/%3E%3Cpath d='M18 240c4-58 40-92 82-92s78 34 82 92z' fill='%23999'/%3E%3C/svg%3E") center 70%/auto 78% no-repeat}
+.ph.scene::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Ccircle cx='230' cy='52' r='22' fill='%23aaa'/%3E%3Cpath d='M0 200 90 80l60 70 40-40 110 90z' fill='%23999'/%3E%3C/svg%3E") center/70% no-repeat}
+.ph span{position:relative;z-index:1;margin:12px;background:var(--w);border:1px solid var(--g5);font:500 11.5px/1.45 var(--sans);padding:7px 10px;max-width:92%;text-align:center}
+.arch{border-radius:999px 999px 18px 18px}
+.round{border-radius:50%}
+
+/* componentes */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:500 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--g7);margin-bottom:22px}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.h2{font-size:clamp(30px,3.8vw,48px);margin-bottom:22px}
+.lead{font-size:18px;color:var(--g7);max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 15px/1 var(--sans);letter-spacing:.03em;padding:17px 28px;border:1.5px solid var(--k);text-decoration:none;border-radius:999px}
+.btn.solid{background:var(--k);color:var(--w)}
+.dark .btn{border-color:var(--w)}
+.dark .btn.solid{background:var(--w);color:var(--k)}
+.link-arrow{font-weight:500;text-decoration:none;border-bottom:1px solid;padding-bottom:3px}
+.press-card{display:block;margin-top:32px;padding:28px 30px;border:1.5px solid var(--k);text-decoration:none}
+.press-card .meta{font-size:13px;color:var(--g7);margin-bottom:12px}
+.press-card .meta b{font:italic 500 19px/1 var(--serif);color:var(--k);margin-right:10px}
+.press-card h3{font-size:34px;margin-bottom:10px}
+.press-card p{color:var(--g7);margin-bottom:18px}
+.pquote{margin:0 0 40px;padding-left:28px;border-left:1.5px solid var(--g5)}
+.pquote p{font:italic 400 22px/1.45 var(--serif)}
+.pquote cite{display:block;margin-top:10px;font:500 12px/1 var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--g7)}
+.letter{max-width:820px;margin:0 auto;border:1.5px solid var(--k);padding:56px 60px 40px;background:var(--w)}
+.letter p{font:italic 400 20px/1.6 var(--serif)}
+.letter p+p{margin-top:18px}
+.letter .last{font:400 44px/1.1 var(--script);text-align:center;margin-top:24px}
+.letter figcaption{margin-top:28px;padding-top:20px;border-top:1px solid var(--g3);text-align:center;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--g7)}
+.story-note{max-width:620px;margin:26px auto 0;text-align:center;font-size:13.5px;color:var(--g7)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--w);border-bottom:1px solid var(--g2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .logo{width:40px;height:34px;border:1.5px dashed var(--g5);display:grid;place-items:center;font-size:9px}
+.brand b{font:500 21px/1 var(--serif);display:block}
+.brand small{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--g5)}
+.top nav{display:flex;gap:30px;font-size:14px}
+.top nav a{text-decoration:none}
+
+/* 01 hero */
+.hero{min-height:92vh;display:grid;grid-template-columns:1.05fr .95fr;padding:0;border-bottom:1px dashed var(--g3)}
+.hero-txt{display:flex;flex-direction:column;justify-content:center;padding:90px 56px 90px max(32px,calc((100vw - var(--max))/2 + 32px))}
+.hero h1{font-size:clamp(40px,5.2vw,72px);margin-bottom:26px}
+.hero .lead{margin-bottom:36px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips li{border:1px solid var(--g3);padding:8px 14px;border-radius:999px;font-size:13px}
+.hero .ph{min-height:620px;border-width:0 0 0 1.5px}
+.glass-card{position:absolute;left:28px;bottom:110px;z-index:2;background:var(--w);border:1px solid var(--g5);padding:16px 20px;font-size:13px}
+
+/* 02 marquee */
+.marquee{padding:22px 0;overflow:hidden;white-space:nowrap;background:#222;color:#fff}
+.marquee p{font:italic 400 28px/1 var(--serif);display:inline-block}
+
+/* 03 identificação */
+.ident{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
+.ident .sticky{position:sticky;top:120px;align-self:start}
+.pains li{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:26px 0;border-bottom:1px solid var(--g2);font-size:18px}
+.pains li i{font:italic 400 30px/1 var(--serif);color:var(--g5)}
+.closing{margin-top:34px;font:italic 400 24px/1.35 var(--serif)}
+
+/* 04 dor é real */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:70px}
+.pillar{border:1px solid var(--g3);padding:30px}
+.pillar h3{font-size:30px;margin-bottom:10px}
+.prose p+p{margin-top:16px}
+.prose p{font-size:17px;color:var(--g7)}
+
+/* 05 missão */
+.mission{text-align:center;padding:140px 0}
+.mission .ph.bg{position:absolute;inset:0;border:0;z-index:0}
+.mission .wrap{position:relative;z-index:1;max-width:900px}
+.mission .ph.round{width:150px;height:150px;margin:0 auto 34px}
+.mission blockquote{margin:0 0 26px;font:italic 400 clamp(30px,3.6vw,46px)/1.2 var(--serif);background:rgba(255,255,255,.85);padding:12px}
+.sig{font:400 40px/1 var(--script)}
+.mission small{display:block;margin-top:22px;font-size:14px;color:var(--g7)}
+
+/* 06 sobre */
+.about-photos{position:relative;padding:0 40px 60px 0}
+.about-photos .main{height:600px}
+.about-photos .detail{position:absolute;right:0;bottom:0;width:210px;height:210px;border:6px solid var(--w)}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:30px 0;border-top:1px solid var(--g3)}
+.creds li{padding:16px 0;border-bottom:1px solid var(--g3);font-size:14.5px}
+.creds li b{display:block;font:500 20px/1.2 var(--serif)}
+
+/* 07 serviços */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:1px solid #666;padding:36px 30px;display:flex;flex-direction:column;gap:14px}
+.card .n{font:italic 400 44px/1 var(--serif);color:#999}
+.card h3{font-size:28px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.tags li{font-size:12px;border:1px solid #777;padding:5px 11px;border-radius:999px}
+
+/* 08 emdr */
+.bilateral{height:30px;position:relative;margin:28px 0;border-top:1px dashed var(--g5);top:14px;max-width:360px}
+.bilateral::after{content:"●  (ponto animado indo e voltando — estímulo bilateral)";position:absolute;top:-10px;left:0;font-size:11px;background:var(--w);padding-right:6px}
+.checks li{padding:12px 0 12px 30px;position:relative;border-bottom:1px solid var(--g2)}
+.checks li::before{content:"✓";position:absolute;left:0}
+
+/* 09 como funciona */
+.process .ph.bg{position:absolute;inset:0;border:0;z-index:0;opacity:.55}
+.process .wrap{position:relative;z-index:1}
+.steps{max-width:620px;margin-top:20px;border-left:1.5px solid #999;padding-left:34px}
+.step{padding:22px 0;position:relative}
+.step::before{content:attr(data-n);position:absolute;left:-56px;top:20px;width:42px;height:42px;border-radius:50%;background:#222;border:1.5px solid #fff;display:grid;place-items:center;font:500 18px/1 var(--serif)}
+.step h3{font-size:28px;margin-bottom:6px}
+
+/* 10 atendimento */
+.places{display:grid;gap:22px}
+.place{border:1px solid var(--g3);padding:34px;background:var(--w)}
+.place h3{font-size:32px;margin:6px 0 10px}
+.place .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--g5)}
+.place .btn{margin-top:22px}
+
+/* 11 faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+details{border-bottom:1px solid var(--g3);padding:24px 0}
+summary{font:500 23px/1.3 var(--serif);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-family:var(--sans);font-weight:300}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--g7);max-width:620px}
+.mini-cta{border:1px solid var(--g3);padding:28px;margin-top:34px}
+
+/* 12 cta final */
+.final{padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:720px}
+.final .ph{border-width:0 1.5px 0 0}
+.final .txt{padding:90px 56px;display:flex;flex-direction:column;justify-content:center}
+form{display:grid;gap:14px;margin-top:30px;max-width:480px}
+label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--g7)}
+input,select,textarea{width:100%;font:400 16px var(--sans);padding:14px 16px;border:1px solid var(--g5);background:var(--w);border-radius:0;margin-top:6px}
+.micro{font-size:13px;color:var(--g5);margin-top:8px}
+
+/* 13 rodapé */
+footer{background:#111;color:#ddd;padding:80px 0 34px;position:relative}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;padding-bottom:44px;border-bottom:1px solid #444}
+.foot h4{font:500 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;color:#fff}
+.foot li{margin:10px 0;font-size:14.5px}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:26px;font-size:12.5px;color:#999}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;border:2px dashed var(--k);background:var(--w);display:grid;place-items:center;font-size:10px;text-align:center;line-height:1.1;text-decoration:none}
+
+@media (max-width:960px){
+  .letter{padding:40px 22px 30px}
+  .top nav{display:none}
+  .hero,.grid2,.ident,.faq,.final{grid-template-columns:1fr}
+  .hero .ph{min-height:520px;order:-1;border-width:0 0 1.5px}
+  .hero-txt{padding:56px 24px}
+  .cards,.pillars{grid-template-columns:1fr}
+  .ident .sticky{position:static}
+  .foot{grid-template-columns:1fr 1fr}
+  .final .ph{min-height:480px;border-width:0 0 1.5px}
+  .final .txt{padding:60px 24px}
+  .wrap{padding:0 24px}
+  section{padding:80px 0}
+  .about-photos .main{height:480px}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="top">
+  <div class="wrap">
+    <a href="#inicio" class="brand"><span class="logo">LÓTUS</span><span><b>Magda Matheus</b><small>Psicóloga · Dor crônica &amp; fibromialgia</small></span></a>
+    <nav>
+      <a href="#sobre">Sobre</a><a href="#na-midia">Na mídia</a><a href="#como-ajudo">Como ajudo</a><a href="#emdr">EMDR</a><a href="#atendimento">Atendimento</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a href="#agendar" class="btn solid">Agendar</a>
+  </div>
+</header>
+
+<!-- ============ 01 HERO ============ -->
+<section class="hero" id="inicio">
+  <span class="wf-tag"><b>01 · Hero</b> — "Estou no lugar certo?" · Desktop: hero-desktop.webp (fundo largo, ela à direita) · Mobile: hero-mobile.webp</span>
+  <div class="hero-txt">
+    <span class="eyebrow">Psicóloga · Anestesiologista · Terapeuta EMDR</span>
+    <h1>Cuido da dor de forma integral para você viver <em>melhor</em>.</h1>
+    <p class="lead">Sou psicóloga e anestesiologista, com atuação dedicada à dor crônica e à fibromialgia. Uno o que a medicina me ensinou sobre a dor à escuta da psicologia, para você reencontrar qualidade de vida, com leveza, no seu dia a dia.</p>
+    <div class="ctas">
+      <a class="btn solid" href="#agendar">Agendar pelo WhatsApp</a>
+      <a class="btn" href="#sobre">Conhecer meu trabalho</a>
+    </div>
+    <ul class="chips">
+      <li>Presencial em Goiânia</li>
+      <li>Online, em português, de onde você estiver</li>
+      <li>Adolescentes e adultos</li>
+      <li>Ouvida pela revista piauí</li>
+    </ul>
+  </div>
+  <div class="ph">
+    <div class="glass-card">Cartão de vidro sobre a foto:<br><b>Dor crônica · Fibromialgia · EMDR</b></div>
+    <span>FOTO: retrato blazer branco + blusa vinho, mão no bolso, olhando para a câmera</span>
+  </div>
+</section>
+
+<!-- ============ 02 FAIXA ============ -->
+<div class="marquee" aria-hidden="true">
+  <p>Dor crônica ✦ Fibromialgia ✦ Terapia EMDR ✦ Qualidade de vida ✦ Ansiedade ✦ Sono ✦ Corpo e mente ✦ Autocuidado ✦ (faixa em movimento contínuo)</p>
+</div>
+
+<!-- ============ 03 IDENTIFICAÇÃO ============ -->
+<section id="identificacao">
+  <span class="wf-tag"><b>03 · Identificação</b> — o visitante se reconhece na dor · sem imagem</span>
+  <div class="wrap ident">
+    <div class="sticky">
+      <span class="eyebrow">Talvez você esteja aqui porque…</span>
+      <h2 class="h2">A dor já ocupou espaço demais na sua <em>rotina</em>.</h2>
+      <p class="lead">E, muitas vezes, quem está de fora não enxerga o quanto ela pesa.</p>
+    </div>
+    <div>
+      <ul class="pains">
+        <li><i>01</i><span>Sente dor quase todos os dias, e ela muda de lugar ou de intensidade sem aviso.</span></li>
+        <li><i>02</i><span>Já fez muitos exames, ouviu que "está tudo normal", mas a dor continua ali.</span></li>
+        <li><i>03</i><span>O cansaço não passa, nem depois de uma noite inteira de sono.</span></li>
+        <li><i>04</i><span>Sente que as pessoas ao seu redor não entendem o que você vive.</span></li>
+        <li><i>05</i><span>Percebe que ansiedade, tristeza ou irritação pioram quando a dor aperta, e vice-versa.</span></li>
+        <li><i>06</i><span>Deixou de fazer coisas que ama por medo de piorar.</span></li>
+      </ul>
+      <p class="closing">Se você se viu em alguma dessas frases, saiba: o que você sente é real, e existe cuidado para isso.</p>
+      <p style="margin-top:22px"><a class="link-arrow" href="#agendar">Quero conversar sobre a minha dor →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 A DOR É REAL ============ -->
+<section class="alt" id="dor">
+  <span class="wf-tag"><b>04 · Um novo olhar sobre a dor</b> — educação + abordagem integral · retrato-serio.webp (moldura em arco)</span>
+  <div class="wrap">
+    <div class="grid2">
+      <div class="ph arch" style="height:560px"><span>FOTO: retrato sério, braços cruzados, camisa listrada azul</span></div>
+      <div>
+        <span class="eyebrow">Um novo olhar sobre a dor</span>
+        <h2 class="h2">A dor é real. E ela não mora só no <em>corpo</em>.</h2>
+        <div class="prose">
+          <p>A dor crônica envolve o sistema nervoso, o sono, as emoções, a história de vida e a forma como lidamos com o estresse. Por isso, quando tratamos apenas o sintoma, uma parte importante fica sem cuidado.</p>
+          <p>No meu trabalho, olho para a pessoa inteira. A psicoterapia ajuda a entender o ciclo entre dor, tensão e ansiedade, a construir recursos para os dias difíceis e a recuperar, aos poucos, o que a dor foi tirando.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><h3>Corpo</h3><p>Entender como a dor funciona diminui o medo e devolve a sensação de controle.</p></div>
+      <div class="pillar"><h3>Mente</h3><p>Ansiedade, estresse e memórias difíceis amplificam a dor. Cuidar delas também é tratar.</p></div>
+      <div class="pillar"><h3>Vida</h3><p>O objetivo é voltar a fazer o que importa para você, com mais leveza.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 MISSÃO ============ -->
+<section class="mission" id="missao">
+  <div class="ph scene bg"><span>FUNDO: campo de girassóis ao pôr do sol (girassois.webp, dos stories) + véu escuro</span></div>
+  <span class="wf-tag"><b>05 · Missão</b> — frase dos stories · avatar magda-girassois.webp</span>
+  <div class="wrap">
+    <div class="ph round"><span>Magda nos girassóis</span></div>
+    <blockquote>"Minha missão é ajudar pessoas a reencontrarem qualidade de vida, mesmo diante dos desafios e da <em>dor</em>."</blockquote>
+    <div class="sig">Magda Matheus</div>
+    <small>A flor de lótus, símbolo do meu trabalho, nasce no lodo e floresce na superfície. Florescer apesar das dificuldades é possível.</small>
+  </div>
+</section>
+
+<!-- ============ 06 SOBRE ============ -->
+<section id="sobre">
+  <span class="wf-tag"><b>06 · Sobre mim</b> — "Posso confiar?" · sobre.webp (arco) + sobre-detalhe.webp (círculo)</span>
+  <div class="wrap grid2">
+    <div>
+      <span class="eyebrow">Muito prazer, eu sou a Magda</span>
+      <h2 class="h2">Da anestesiologia à psicologia: uma vida dedicada a cuidar da <em>dor</em>.</h2>
+      <div class="prose">
+        <p>Sou anestesiologista e psicóloga. Na medicina, convivi de perto com a dor em suas muitas formas, e aprendi que ela vai muito além do que aparece nos exames.</p>
+        <p>Na psicologia, encontrei o caminho para cuidar do que a dor carrega em silêncio: o medo, o cansaço, a sensação de não ser compreendido. Hoje, meu trabalho é dedicado a pessoas com dor crônica e fibromialgia, e sou apaixonada pelo tema qualidade de vida.</p>
+        <p>Também sou terapeuta EMDR, abordagem que uso para ajudar a processar experiências difíceis que podem manter o corpo em estado de alerta.</p>
+      </div>
+      <ul class="creds">
+        <li><b>Psicóloga</b>CRP 09/21500</li>
+        <li><b>Anestesiologista</b>CRM-GO 6996</li>
+        <li><b>Terapeuta EMDR</b>Abordagem para traumas</li>
+        <li><b>Dor crônica e fibromialgia</b>Foco de atuação</li>
+      </ul>
+      <div class="sig" style="margin-bottom:26px">Magda Matheus</div>
+      <a class="btn solid" href="#agendar">Agendar uma conversa</a>
+    </div>
+    <div class="about-photos">
+      <div class="ph arch main"><span>FOTO: sorriso aberto, colete marrom + camisa branca</span></div>
+      <div class="ph round detail"><span>DETALHE: mão no queixo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06b NA MÍDIA ============ -->
+<section class="alt" id="na-midia">
+  <span class="wf-tag"><b>06b · Na mídia</b> — autoridade: reportagem da revista piauí · sem foto (card do artigo + citações)</span>
+  <div class="wrap grid2">
+    <div>
+      <span class="eyebrow">Na mídia</span>
+      <h2 class="h2">Dar voz a uma dor que ninguém <em>vê</em>.</h2>
+      <p class="lead">Fui uma das especialistas ouvidas pela revista piauí na reportagem “A dor invisível”, sobre a fibromialgia no Brasil. Levar informação séria sobre a doença também é parte do meu trabalho.</p>
+      <a class="press-card" href="https://piaui.uol.com.br/web/dor-invisivel-fibromialgia/" target="_blank" rel="noopener">
+        <div class="meta"><b>revista piauí</b>Agosto de 2026 · por Pedro Moro</div>
+        <h3>A dor invisível</h3>
+        <p>O Brasil começa a abrir os olhos para os que sofrem de fibromialgia, agora equiparados por lei às pessoas com deficiência.</p>
+        <span class="link-arrow">Ler a reportagem →</span>
+      </a>
+    </div>
+    <div>
+      <blockquote class="pquote"><p>"Imagine uma pessoa com dor intensa em várias partes do corpo, 24 horas por dia, sete dias na semana, que não dorme e está sempre cansada, e ainda precisa enfrentar a descrença alheia."</p><cite>Magda Matheus, à piauí</cite></blockquote>
+      <blockquote class="pquote"><p>"Os fatores psicológicos não criam a doença, embora possam influenciar seu desenvolvimento, sua intensidade e sua evolução."</p><cite>Magda Matheus, à piauí</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 COMO POSSO TE AJUDAR ============ -->
+<section class="dark" id="como-ajudo">
+  <span class="wf-tag" style="background:#fff;color:#111"><b>07 · Como posso te ajudar</b> — "Resolve o meu problema?" · 6 cards numerados, sem foto</span>
+  <div class="wrap">
+    <span class="eyebrow">Como posso te ajudar</span>
+    <h2 class="h2" style="max-width:760px">Um cuidado pensado para quem convive com <em>dor</em>.</h2>
+    <p class="lead" style="margin-bottom:60px">Cada pessoa chega com uma história. O cuidado é construído a partir dela.</p>
+    <div class="cards">
+      <article class="card"><span class="n">01</span><h3>Psicoterapia para dor crônica</h3><p>Para dores que persistem por meses: lombar, cervical, enxaqueca, articulares ou difusas. Trabalhamos o impacto da dor na rotina, nas emoções e nas relações.</p><ul class="tags"><li>Dor lombar</li><li>Enxaqueca</li><li>Dor difusa</li></ul></article>
+      <article class="card"><span class="n">02</span><h3>Fibromialgia</h3><p>Acolhimento e estratégias para lidar com a dor generalizada, a fadiga, o sono que não descansa e a sensibilidade emocional que costumam acompanhar o diagnóstico.</p><ul class="tags"><li>Fadiga</li><li>Sono</li><li>Sensibilidade</li></ul></article>
+      <article class="card"><span class="n">03</span><h3>Terapia EMDR</h3><p>Abordagem recomendada pela Organização Mundial da Saúde para o tratamento de traumas, que ajuda a reprocessar memórias que ainda geram sofrimento.</p><ul class="tags"><li>Traumas</li><li>Memórias difíceis</li><li>Estresse</li></ul></article>
+      <article class="card"><span class="n">04</span><h3>Ansiedade e estresse ligados à dor</h3><p>Quando dor e ansiedade se alimentam, aprender a interromper esse ciclo faz diferença no dia a dia.</p><ul class="tags"><li>Ansiedade</li><li>Estresse</li><li>Tensão</li></ul></article>
+      <article class="card"><span class="n">05</span><h3>Educação em dor</h3><p>Entender o que acontece no seu corpo diminui o medo, ajuda nas decisões e devolve a você o protagonismo no seu cuidado.</p><ul class="tags"><li>Informação</li><li>Autonomia</li><li>Autocuidado</li></ul></article>
+      <article class="card"><span class="n">06</span><h3>Qualidade de vida</h3><p>Retomar atividades, rotina, sono e relações com mais leveza: esse é o horizonte do nosso trabalho juntos.</p><ul class="tags"><li>Rotina</li><li>Sono</li><li>Bem-estar</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 EMDR ============ -->
+<section class="alt" id="emdr">
+  <span class="wf-tag"><b>08 · Terapia EMDR</b> — explica a abordagem · retrato-oculos.webp (arco)</span>
+  <div class="wrap grid2">
+    <div>
+      <span class="eyebrow">Terapia EMDR</span>
+      <h2 class="h2">Quando o corpo ainda carrega o que a mente tenta <em>esquecer</em>.</h2>
+      <div class="prose">
+        <p>EMDR (Dessensibilização e Reprocessamento por Movimentos Oculares) é uma abordagem de psicoterapia estruturada que ajuda o cérebro a reprocessar lembranças difíceis, para que elas deixem de disparar o mesmo sofrimento no presente.</p>
+        <p>Em pessoas com dor crônica, experiências marcantes, como um acidente, uma cirurgia ou um período de muito estresse, podem manter o sistema nervoso em alerta. O EMDR é uma das ferramentas que posso integrar ao seu cuidado, sempre após uma avaliação individual.</p>
+      </div>
+      <div class="bilateral"></div>
+      <ul class="checks">
+        <li>Recomendada pela OMS para o estresse pós-traumático</li>
+        <li>Protocolo estruturado, em etapas</li>
+        <li>Indicação feita após a avaliação inicial</li>
+      </ul>
+      <p style="margin-top:30px"><a class="btn" href="#agendar">Quero saber se o EMDR é para mim</a></p>
+    </div>
+    <div class="ph arch" style="height:600px"><span>FOTO: blazer branco, óculos, mão no queixo</span></div>
+  </div>
+</section>
+
+<!-- ============ 09 COMO FUNCIONA ============ -->
+<section class="dark process" id="como-funciona">
+  <div class="ph bg"><span>FUNDO: foto em atendimento (consulta-duotone.webp, duotone), sujeito à direita</span></div>
+  <span class="wf-tag" style="background:#fff;color:#111"><b>09 · Como funciona</b> — remove a insegurança do 1º contato · linha do tempo vertical</span>
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2 class="h2" style="max-width:640px">Do primeiro contato ao acompanhamento, no seu <em>tempo</em>.</h2>
+    <div class="steps">
+      <div class="step" data-n="1"><h3>Você me chama no WhatsApp</h3><p>Tire suas dúvidas, conheça a forma de atendimento e escolha o melhor horário.</p></div>
+      <div class="step" data-n="2"><h3>Primeira sessão: escuta e avaliação</h3><p>Conheço sua história, a sua dor e o que ela mudou na sua vida. Sem pressa.</p></div>
+      <div class="step" data-n="3"><h3>Plano de cuidado</h3><p>Definimos juntos objetivos e caminhos: psicoterapia, EMDR, educação em dor e estratégias para o dia a dia.</p></div>
+      <div class="step" data-n="4"><h3>Acompanhamento</h3><p>Revisamos o caminho conforme você avança, respeitando o seu ritmo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09b RELATO ============ -->
+<section class="alt" id="relatos">
+  <span class="wf-tag"><b>09b · Relato de paciente</b> — prova social real, anônima · ícone de lótus no topo da carta <span class="todo">TODO autorização por escrito</span></span>
+  <div class="wrap">
+    <div style="text-align:center;max-width:720px;margin:0 auto 50px">
+      <span class="eyebrow">Relato de paciente</span>
+      <h2 class="h2">Palavras de quem percorreu esse <em>caminho</em>.</h2>
+    </div>
+    <figure class="letter">
+      <blockquote style="margin:0">
+        <p>Por muito tempo vivi prisioneira da dor física e emocional. A fibromialgia roubava meus dias, meu ânimo, minha esperança e, muitas vezes, a minha vontade de continuar vivendo.</p>
+        <p>Hoje, depois de todo o processo na terapia e das suas técnicas, eu posso dizer com convicção e verdade: estou curada. Curada no corpo, que finalmente não responde mais com dor. Curada na alma, que voltou a sentir leveza, amor e vontade de viver.</p>
+        <p>Magda, essa experiência me libertou. <b>Me devolveu a vida, me devolveu a mim mesma.</b></p>
+        <p>Seu olhar, seu acolhimento e seu cuidado me tocaram em um lugar profundo, exatamente onde a dor nasceu, e foi ali que ela se dissolveu. Te escrevo com o coração transbordando em gratidão pela profissional séria e comprometida que você é.</p>
+        <p class="last">Gratidão por uma vida sem dor.</p>
+      </blockquote>
+      <figcaption>Paciente com fibromialgia · mensagem enviada à Magda · identidade preservada</figcaption>
+    </figure>
+    <p class="story-note">Este é o relato de uma experiência individual. Cada pessoa tem uma história e responde ao cuidado de um jeito; não há promessa de resultado.</p>
+    <p style="text-align:center;margin-top:34px"><a class="btn" href="#agendar">Quero começar o meu cuidado</a></p>
+  </div>
+</section>
+
+<!-- ============ 10 ATENDIMENTO ============ -->
+<section id="atendimento">
+  <span class="wf-tag"><b>10 · Onde atendo</b> — presencial × online · retrato-azul.webp (arco)</span>
+  <div class="wrap grid2">
+    <div class="ph arch" style="height:620px"><span>FOTO: sorrindo, camisa listrada + calça azul</span></div>
+    <div>
+      <span class="eyebrow">Onde atendo</span>
+      <h2 class="h2">Presencial em Goiânia ou online, de onde você <em>estiver</em>.</h2>
+      <p class="lead" style="margin-bottom:34px">Atendo adolescentes e adultos.</p>
+      <div class="places">
+        <div class="place">
+          <span class="kicker">Presencial</span>
+          <h3>Goiânia · GO</h3>
+          <p>Av. T-4, nº 619, sala 605<br>Setor Bueno · Goiânia-GO</p>
+          <p style="margin-bottom:18px"><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20T-4%2C%20619%2C%20Setor%20Bueno%2C%20Goi%C3%A2nia%20-%20GO" target="_blank" rel="noopener">Ver no mapa →</a></p>
+          <a class="btn solid" href="#agendar">Agendar presencial</a>
+        </div>
+        <div class="place">
+          <span class="kicker">Online</span>
+          <h3>Por videochamada</h3>
+          <p>Para quem fala português, no Brasil ou no exterior, com o mesmo cuidado do atendimento presencial.</p>
+          <a class="btn" href="#agendar">Agendar online</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11 FAQ ============ -->
+<section class="alt" id="duvidas">
+  <span class="wf-tag"><b>11 · Dúvidas frequentes</b> — remove objeções · acordeão</span>
+  <div class="wrap faq">
+    <div>
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 class="h2">Perguntas que costumo <em>ouvir</em>.</h2>
+      <div class="mini-cta">
+        <p style="font:500 22px/1.3 var(--serif);margin-bottom:16px">Ficou alguma dúvida?</p>
+        <a class="link-arrow" href="#agendar">Fale comigo pelo WhatsApp →</a>
+      </div>
+    </div>
+    <div>
+      <details open><summary>Preciso ter diagnóstico de fibromialgia para agendar?</summary><p>Não. Se você convive com dor persistente, com ou sem diagnóstico fechado, já pode buscar acompanhamento psicológico. Quando for importante, oriento sobre outros profissionais que podem somar ao seu cuidado.</p></details>
+      <details><summary>Psicologia ajuda em uma dor que é física?</summary><p>Sim. A dor é sempre real, e a forma como o sistema nervoso a processa é influenciada pelo sono, pelo estresse, pelas emoções e pelas experiências. A psicoterapia faz parte do cuidado multiprofissional da dor crônica.</p></details>
+      <details><summary>A psicoterapia substitui meu tratamento médico?</summary><p>Não, ela complementa. O ideal é que o cuidado com a dor seja integrado e que você continue o acompanhamento com seu médico.</p></details>
+      <details><summary>O que é EMDR e como sei se é indicado para mim?</summary><p>É uma abordagem de psicoterapia para reprocessar memórias difíceis. A indicação é feita depois da avaliação inicial, considerando a sua história e o seu momento.</p></details>
+      <details><summary>O atendimento online funciona?</summary><p>Sim. As sessões online seguem os mesmos cuidados das presenciais e permitem que você seja atendido de qualquer lugar, em português.</p></details>
+      <details><summary>Você atende adolescentes?</summary><p>Sim, atendo adolescentes e adultos. No caso de menores de idade, os responsáveis participam do primeiro contato.</p></details>
+      <details><summary>Como agendar? Quais são os valores?</summary><p>Valores, horários e formas de pagamento são informados pelo WhatsApp. É só me chamar.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12 CTA FINAL + FORMULÁRIO ============ -->
+<section class="final" id="agendar">
+  <span class="wf-tag"><b>12 · Agendamento</b> — formulário que abre o WhatsApp · cta-desktop.webp (ela à esquerda, texto à direita)</span>
+  <div class="ph"><span>FOTO: corpo inteiro sentada na cadeira, prancheta na mão</span></div>
+  <div class="txt">
+    <span class="eyebrow">Dê o primeiro passo</span>
+    <h2 class="h2">A dor não precisa ser enfrentada em <em>silêncio</em>.</h2>
+    <p class="lead">Juntos, podemos buscar mais qualidade de vida, com leveza e bem-estar no seu dia a dia.</p>
+    <form>
+      <div><label for="f-nome">Seu nome</label><input id="f-nome" placeholder="Como posso te chamar?"></div>
+      <div><label for="f-mod">Atendimento</label><select id="f-mod"><option>Online</option><option>Presencial em Goiânia</option><option>Ainda não sei</option></select></div>
+      <div><label for="f-msg">Mensagem (opcional)</label><textarea id="f-msg" rows="3" placeholder="Conte brevemente o que te traz aqui"></textarea></div>
+      <button class="btn solid" type="button">Enviar pelo WhatsApp</button>
+      <p class="micro">Seus dados não ficam salvos neste site: a mensagem é aberta direto no seu WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 13 RODAPÉ ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#inicio" class="brand"><span class="logo" style="border-color:#888">LÓTUS</span><span><b>Magda Matheus</b><small style="color:#999">Psicóloga · Anestesiologista</small></span></a>
+        <p style="margin-top:18px;font-size:14.5px;max-width:320px">Cuidado integral da dor crônica e da fibromialgia. Presencial em Goiânia e online.</p>
+      </div>
+      <div><h4>Navegue</h4><ul><li>Sobre</li><li>Na mídia</li><li>Relatos</li><li>Como ajudo</li><li>EMDR</li><li>Atendimento</li><li>Dúvidas</li></ul></div>
+      <div><h4>Contato</h4><ul><li>WhatsApp (62) 99973-2644</li><li>Av. T-4, nº 619, sala 605 · Setor Bueno · Goiânia-GO</li><li>Online</li></ul></div>
+      <div><h4>Redes</h4><ul><li>Instagram @psi_magdamatheus</li><li>TikTok @psi_magdamatheus</li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Magda Matheus · Psicóloga CRP 09/21500 · Médica CRM-GO 6996</span>
+      <span>As informações deste site têm caráter informativo e não substituem uma consulta. Em situação de crise, ligue 188 (CVV) ou procure o serviço de urgência mais próximo.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#agendar">Bolha<br>WhatsApp</a>
+</body>
+</html>
