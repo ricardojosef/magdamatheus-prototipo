@@ -117,8 +117,9 @@ section{position:relative}
 
 /* --------- preloader --------- */
 .preloader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center}
-.preloader svg{width:96px;height:auto}
-.preloader svg path{fill:none;stroke:var(--gold);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.preloader .pl-logo{display:block;width:113px;height:auto;margin:0 auto;--p:100%;
+  -webkit-mask-image:linear-gradient(to top,#000 var(--p),transparent calc(var(--p) + 18%));
+  mask-image:linear-gradient(to top,#000 var(--p),transparent calc(var(--p) + 18%))}
 .preloader p{margin-top:14px;text-align:center;font:italic 400 19px/1 var(--serif);color:var(--plum-900);letter-spacing:.02em}
 html:not(.js) .preloader,.no-anim .preloader{display:none}
 
@@ -171,7 +172,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 .chips li{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-size:13.5px;color:var(--ink-2);background:rgba(255,255,255,.55);border:1px solid rgba(176,133,70,.25);backdrop-filter:blur(6px)}
 .chips li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold-2)}
 .hero-badge{position:absolute;z-index:3;right:max(36px,calc((100vw - var(--max))/2 + 10px));bottom:15%;padding:18px 22px;border-radius:18px;background:rgba(250,245,238,.62);border:1px solid rgba(255,255,255,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 24px 50px -24px rgba(46,13,31,.35);display:flex;gap:14px;align-items:center}
-.hero-badge img{width:40px}
+.hero-badge img{width:40px;height:auto}
 .hero-badge b{display:block;font:400 17px/1.2 var(--serif);color:var(--plum-900)}
 .hero-badge span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--fuchsia)}
 .lotus-deco{position:absolute;z-index:1;left:-60px;top:50%;width:560px;transform:translateY(-50%);opacity:.22;pointer-events:none}
@@ -197,6 +198,10 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 .pains li:hover i{transform:translateX(8px)}
 .closing{margin-top:40px;padding-left:26px;border-left:2px solid var(--gold-2);font:italic 400 23px/1.45 var(--serif);color:var(--plum-900)}
 .ident .link-arrow{margin-top:28px}
+.ident-photo{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:var(--sand);box-shadow:0 40px 70px -45px rgba(46,13,31,.45)}
+.ident-photo img{width:100%;height:100%;object-fit:cover;transform-origin:center}
+.ident-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(46,13,31,.28),rgba(46,13,31,0) 45%);pointer-events:none}
+.ident-photo figcaption{position:absolute;left:20px;bottom:16px;z-index:1;font:italic 400 17px/1.3 var(--serif);color:#FBF1E6}
 
 /* --------- molduras de foto --------- */
 .arch{position:relative;border-radius:999px 999px 22px 22px;overflow:hidden;background:var(--sand);isolation:isolate}
@@ -246,7 +251,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 .about-photos .detail{position:absolute;left:-60px;bottom:0;width:220px;height:220px;border-radius:50%;overflow:hidden;border:8px solid var(--bg);box-shadow:0 30px 60px -30px rgba(46,13,31,.45)}
 .about-photos .detail img{width:100%;height:100%;object-fit:cover}
 .about-photos .seal{position:absolute;right:-24px;top:16%;width:116px;height:116px;border-radius:50%;background:var(--plum-900);display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(46,13,31,.6)}
-.about-photos .seal img{width:58px}
+.about-photos .seal img{width:58px;height:auto}
 .creds{display:grid;grid-template-columns:1fr 1fr;margin:38px 0 34px;border-top:1px solid var(--line)}
 .creds li{padding:20px 18px 20px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
 .creds li:nth-child(odd){border-right:1px solid var(--line)}
@@ -267,6 +272,11 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 .card::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .5s ease;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(218,63,126,.22),transparent 60%)}
 .card:hover{border-color:rgba(233,211,168,.42)}
 .card:hover::before{opacity:1}
+.card-img{position:relative;margin:-40px -34px 6px;aspect-ratio:16/10;overflow:hidden}
+.card-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.55) brightness(.82);transform:scale(1.02);transition:transform 1.1s var(--ease),filter .8s ease}
+.card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--plum-900) 0%,rgba(46,13,31,.35) 45%,rgba(46,13,31,.05) 100%);pointer-events:none}
+.card:hover .card-img img{transform:scale(1.08);filter:saturate(1) brightness(.95)}
+.card .card-img + .n{margin-top:-46px;position:relative;z-index:1}
 .card .n{font:italic 400 42px/1 var(--serif);color:var(--gold-2);margin-bottom:8px}
 .card h3{font-size:25px;line-height:1.15;color:#FBF1E6}
 .card p{font-size:15.5px;color:rgba(251,241,230,.72)}
@@ -448,7 +458,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
   .about-photos{max-width:440px;margin:0 auto;width:86%}
   .about-photos .detail{left:-20px;width:150px;height:150px}
   .about-photos .seal{right:-14px;width:86px;height:86px}
-  .about-photos .seal img{width:44px}
+  .about-photos .seal img{width:44px;height:auto}
   .emdr .arch-wrap{order:-1;max-width:440px;margin:0 auto;width:86%}
   .emdr .float-card{left:-14px}
   .creds{grid-template-columns:1fr}
@@ -492,14 +502,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 <!-- Preloader -->
 <div class="preloader" aria-hidden="true">
   <div>
-    <svg viewBox="0 0 120 84" class="lotus-svg">
-      <path d="M60 6 C71 22 71 46 60 66 C49 46 49 22 60 6Z"/>
-      <path d="M60 66 C45 54 33 38 30 20 C45 27 56 42 60 66Z"/>
-      <path d="M60 66 C75 54 87 38 90 20 C75 27 64 42 60 66Z"/>
-      <path d="M60 68 C40 66 20 54 8 36 C28 36 46 47 60 68Z"/>
-      <path d="M60 68 C80 66 100 54 112 36 C92 36 74 47 60 68Z"/>
-      <path d="M26 76 Q60 86 94 76"/>
-    </svg>
+    <img class="pl-logo" src="img/lotus.png" alt="" width="113" height="98">
     <p>Magda Matheus</p>
   </div>
 </div>
@@ -591,6 +594,10 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
       <span class="eyebrow" data-rv>Talvez você esteja aqui porque…</span>
       <h2 class="h2 split">A dor já ocupou espaço demais na sua <em>rotina</em>.</h2>
       <p class="lead" data-rv>E, muitas vezes, quem está de fora não enxerga o quanto ela pesa.</p>
+      <figure class="ident-photo">
+        <img src="img/dor-rotina.webp" alt="Mulher sentada na cama ao acordar, com a mão no pescoço dolorido" loading="lazy" width="1100" height="825">
+        <figcaption>Acordar já cansada também é sinal.</figcaption>
+      </figure>
     </div>
     <div>
       <ul class="pains">
@@ -612,7 +619,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
   <div class="wrap">
     <div class="grid">
       <div class="arch-wrap" data-rv>
-        <div class="arch par"><img src="img/retrato-serio.webp" alt="Magda Matheus com camisa listrada azul, olhar acolhedor" loading="lazy" width="853" height="1066"></div>
+        <div class="arch par"><img src="img/dor-real.webp" alt="Mulher de costas com as mãos na cabeça, tensão no pescoço e nos ombros" loading="lazy" width="656" height="853"></div>
       </div>
       <div>
         <span class="eyebrow" data-rv>Um novo olhar sobre a dor</span>
@@ -722,12 +729,12 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
       <p class="lead" data-rv>Cada pessoa chega com uma história. O cuidado é construído a partir dela.</p>
     </div>
     <div class="cards">
-      <article class="card hov" data-rv><span class="n">01</span><h3>Psicoterapia para dor crônica</h3><div class="line"></div><p>Para dores que persistem por meses: lombar, cervical, enxaqueca, articulares ou difusas. Trabalhamos o impacto da dor na rotina, nas emoções e nas relações.</p><ul class="tags"><li>Dor lombar</li><li>Enxaqueca</li><li>Dor difusa</li></ul></article>
-      <article class="card hov" data-rv><span class="n">02</span><h3>Fibromialgia</h3><div class="line"></div><p>Acolhimento e estratégias para lidar com a dor generalizada, a fadiga, o sono que não descansa e a sensibilidade emocional que costumam acompanhar o diagnóstico.</p><ul class="tags"><li>Fadiga</li><li>Sono</li><li>Sensibilidade</li></ul></article>
-      <article class="card hov" data-rv><span class="n">03</span><h3>Terapia EMDR</h3><div class="line"></div><p>Abordagem recomendada pela Organização Mundial da Saúde para o tratamento de traumas, que ajuda a reprocessar memórias que ainda geram sofrimento.</p><ul class="tags"><li>Traumas</li><li>Memórias difíceis</li><li>Estresse</li></ul></article>
-      <article class="card hov" data-rv><span class="n">04</span><h3>Ansiedade e estresse ligados à dor</h3><div class="line"></div><p>Quando dor e ansiedade se alimentam, aprender a interromper esse ciclo faz diferença no dia a dia.</p><ul class="tags"><li>Ansiedade</li><li>Estresse</li><li>Tensão</li></ul></article>
-      <article class="card hov" data-rv><span class="n">05</span><h3>Educação em dor</h3><div class="line"></div><p>Entender o que acontece no seu corpo diminui o medo, ajuda nas decisões e devolve a você o protagonismo no seu cuidado.</p><ul class="tags"><li>Informação</li><li>Autonomia</li><li>Autocuidado</li></ul></article>
-      <article class="card hov" data-rv><span class="n">06</span><h3>Qualidade de vida</h3><div class="line"></div><p>Retomar atividades, rotina, sono e relações com mais leveza: esse é o horizonte do nosso trabalho juntos.</p><ul class="tags"><li>Rotina</li><li>Sono</li><li>Bem-estar</li></ul></article>
+      <article class="card hov" data-rv><div class="card-img"><img src="img/cond-lombar.webp" alt="Mulher sentada à mesa de trabalho com a mão na lombar" loading="lazy" width="760" height="475"></div><span class="n">01</span><h3>Psicoterapia para dor crônica</h3><div class="line"></div><p>Para dores que persistem por meses: lombar, cervical, enxaqueca, articulares ou difusas. Trabalhamos o impacto da dor na rotina, nas emoções e nas relações.</p><ul class="tags"><li>Dor lombar</li><li>Enxaqueca</li><li>Dor difusa</li></ul></article>
+      <article class="card hov" data-rv><div class="card-img"><img src="img/cond-fibro.webp" alt="Mulher de olhos fechados, exausta, com a mão na cabeça" loading="lazy" width="760" height="475"></div><span class="n">02</span><h3>Fibromialgia</h3><div class="line"></div><p>Acolhimento e estratégias para lidar com a dor generalizada, a fadiga, o sono que não descansa e a sensibilidade emocional que costumam acompanhar o diagnóstico.</p><ul class="tags"><li>Fadiga</li><li>Sono</li><li>Sensibilidade</li></ul></article>
+      <article class="card hov" data-rv><div class="card-img"><img src="img/cond-emdr.webp" alt="Mulher sentada junto à janela, abraçando os joelhos" loading="lazy" width="760" height="475"></div><span class="n">03</span><h3>Terapia EMDR</h3><div class="line"></div><p>Abordagem recomendada pela Organização Mundial da Saúde para o tratamento de traumas, que ajuda a reprocessar memórias que ainda geram sofrimento.</p><ul class="tags"><li>Traumas</li><li>Memórias difíceis</li><li>Estresse</li></ul></article>
+      <article class="card hov" data-rv><div class="card-img"><img src="img/cond-ansiedade.webp" alt="Mulher pensativa olhando pela janela" loading="lazy" width="760" height="475"></div><span class="n">04</span><h3>Ansiedade e estresse ligados à dor</h3><div class="line"></div><p>Quando dor e ansiedade se alimentam, aprender a interromper esse ciclo faz diferença no dia a dia.</p><ul class="tags"><li>Ansiedade</li><li>Estresse</li><li>Tensão</li></ul></article>
+      <article class="card hov" data-rv><div class="card-img"><img src="img/cond-educacao.webp" alt="Mulher lendo um livro sentada no gramado" loading="lazy" width="760" height="475"></div><span class="n">05</span><h3>Educação em dor</h3><div class="line"></div><p>Entender o que acontece no seu corpo diminui o medo, ajuda nas decisões e devolve a você o protagonismo no seu cuidado.</p><ul class="tags"><li>Informação</li><li>Autonomia</li><li>Autocuidado</li></ul></article>
+      <article class="card hov" data-rv><div class="card-img"><img src="img/cond-vida.webp" alt="Mulher deitada na grama, relaxada, de olhos fechados" loading="lazy" width="760" height="475"></div><span class="n">06</span><h3>Qualidade de vida</h3><div class="line"></div><p>Retomar atividades, rotina, sono e relações com mais leveza: esse é o horizonte do nosso trabalho juntos.</p><ul class="tags"><li>Rotina</li><li>Sono</li><li>Bem-estar</li></ul></article>
     </div>
     <div class="after" data-rv><a class="btn btn-ghost" href="https://wa.me/5562999732644" target="_blank" rel="noopener" data-msg="Olá, Dra. Magda! Vim pelo site e gostaria de saber como você pode me ajudar.">Conversar sobre o meu caso</a></div>
   </div>
@@ -1025,8 +1032,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
   ScrollTrigger.create({ start: 0, end: 'max', onUpdate: setTop }); setTop();
 
   /* ---------- preloader + entrada do hero ---------- */
-  const lotusPaths = $$('.preloader path');
-  lotusPaths.forEach(p => { const l = p.getTotalLength(); gsap.set(p, { strokeDasharray: l, strokeDashoffset: l }); });
+  gsap.set('.pl-logo', { '--p': '-18%', scale: .94 });
   const decoPaths = $$('.lotus-deco path');
   decoPaths.forEach(p => { const l = p.getTotalLength(); gsap.set(p, { strokeDasharray: l, strokeDashoffset: l }); });
   gsap.set('.h-in, .h-badge', { opacity: 0, y: 26 });
@@ -1035,7 +1041,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 
   const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
   intro
-    .to(lotusPaths, { strokeDashoffset: 0, duration: 1.1, stagger: .07, ease: 'power2.inOut' })
+    .to('.pl-logo', { '--p': '100%', scale: 1, duration: 1.3, ease: 'power2.inOut' })
     .from('.preloader p', { opacity: 0, y: 10, duration: .6 }, '-=.6')
     .to('.preloader', { clipPath: 'inset(0% 0% 100% 0%)', duration: 1, ease: 'power4.inOut' }, '+=.15')
     .set('.preloader', { display: 'none' })
@@ -1093,6 +1099,13 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
     clipPath: 'inset(0% 0 0 0 round 999px 999px 22px 22px)', duration: 1.6, ease: 'power4.inOut',
     scrollTrigger: { trigger: '.about-photos', start: 'top 78%', once: true }
   });
+  /* foto da identificação: revelação de baixo para cima + zoom suave */
+  if ($('.ident-photo')) {
+    gsap.timeline({ scrollTrigger: { trigger: '.ident-photo', start: 'top 85%', once: true } })
+      .fromTo('.ident-photo', { clipPath: 'inset(100% 0 0 0 round 24px)' }, { clipPath: 'inset(0% 0 0 0 round 24px)', duration: 1.4, ease: 'power4.inOut' })
+      .from('.ident-photo img', { scale: 1.18, duration: 1.8, ease: 'power3.out' }, 0)
+      .from('.ident-photo figcaption', { opacity: 0, y: 12, duration: .8 }, .9);
+  }
   gsap.from('.about-photos .seal', { rotate: -120, duration: 1.6, ease: 'power3.out', scrollTrigger: { trigger: '.about-photos', start: 'top 70%', once: true } });
 
   /* ---------- missão: fundo + citação palavra por palavra ---------- */
