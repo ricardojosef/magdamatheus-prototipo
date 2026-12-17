@@ -200,8 +200,8 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 .ident .link-arrow{margin-top:28px}
 .ident-photo{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:var(--sand);box-shadow:0 40px 70px -45px rgba(46,13,31,.45)}
 .ident-photo img{width:100%;height:100%;object-fit:cover;transform-origin:center}
-.ident-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(46,13,31,.28),rgba(46,13,31,0) 45%);pointer-events:none}
-.ident-photo figcaption{position:absolute;left:20px;bottom:16px;z-index:1;font:italic 400 17px/1.3 var(--serif);color:#FBF1E6}
+.ident-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(46,13,31,.55),rgba(46,13,31,0) 40%);pointer-events:none}
+.ident-photo figcaption{position:absolute;left:20px;bottom:16px;z-index:1;font:italic 400 17px/1.3 var(--serif);color:#FBF1E6;text-shadow:0 1px 8px rgba(46,13,31,.5)}
 
 /* --------- molduras de foto --------- */
 .arch{position:relative;border-radius:999px 999px 22px 22px;overflow:hidden;background:var(--sand);isolation:isolate}
@@ -234,8 +234,8 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
   radial-gradient(60% 70% at 50% 40%,rgba(46,13,31,.55),rgba(31,8,21,.9)),
   linear-gradient(180deg,rgba(31,8,21,.6),rgba(46,13,31,.85))}
 .mission .wrap{position:relative;z-index:1;max-width:980px}
-.avatar{position:relative;width:190px;height:190px;margin:0 auto 46px}
-.avatar img{position:absolute;inset:24px;width:calc(100% - 48px);height:calc(100% - 48px);border-radius:50%;object-fit:cover;object-position:center 30%;border:2px solid var(--gold-2)}
+.avatar{position:relative;width:240px;height:240px;margin:0 auto 46px}
+.avatar img{position:absolute;inset:24px;width:calc(100% - 48px);height:calc(100% - 48px);border-radius:50%;object-fit:cover;object-position:center;border:2px solid var(--gold-2)}
 .avatar svg{position:absolute;inset:0;width:100%;height:100%}
 .avatar text{font:500 9.6px var(--sans);letter-spacing:.32em;text-transform:uppercase;fill:var(--gold-3)}
 .quote{font:italic 400 clamp(27px,3.4vw,44px)/1.28 var(--serif);color:#FBF1E6;margin:0 0 34px}
@@ -444,6 +444,9 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
   .hero-m::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,var(--bg) 6%,rgba(250,245,238,.75) 18%,rgba(250,245,238,0) 42%)}
   .hero-content{padding:0 0 70px;margin-top:-34px;position:relative;z-index:2}
   .hero .eyebrow{letter-spacing:.09em;font-size:10.5px}
+  .top .brand small{letter-spacing:.14em;font-size:9px;line-height:1.5}
+  .top .brand .sep{display:none}
+  .top .brand .l2{display:block}
   .hero .eyebrow::before{width:18px}
   .hero h1{font-size:clamp(36px,9.6vw,52px)}
   .eyebrow{letter-spacing:.16em;font-size:11px;gap:10px}
@@ -514,7 +517,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
   <div class="wrap">
     <a href="#inicio" class="brand" aria-label="Magda Matheus — início">
       <img src="img/lotus.png" alt="" width="113" height="98">
-      <span><b>Magda Matheus</b><small>Psicóloga · Dor crônica</small></span>
+      <span><b>Magda Matheus</b><small>Psicóloga · Terapeuta EMDR<span class="sep"> · </span><span class="l2">Dor crônica</span></small></span>
     </a>
     <nav class="nav" aria-label="Principal">
       <a class="l" href="#sobre">Sobre</a>
@@ -555,9 +558,9 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
 
   <div class="wrap">
     <div class="hero-content">
-      <span class="eyebrow h-in">Psicóloga · Anestesiologista · Terapeuta EMDR</span>
+      <span class="eyebrow h-in">Psicóloga · Terapeuta EMDR · Anestesiologista</span>
       <h1 class="split" id="h1">Cuido da dor de forma integral para você viver <em>melhor</em>.</h1>
-      <p class="lead h-in">Sou psicóloga e anestesiologista, com atuação dedicada à dor crônica e à fibromialgia. Uno o que a medicina me ensinou sobre a dor à escuta da psicologia, para você reencontrar qualidade de vida, com leveza, no seu dia a dia.</p>
+      <p class="lead h-in">Sou psicóloga, terapeuta EMDR e anestesiologista, com atuação dedicada à dor crônica e à fibromialgia. Uno o que a medicina me ensinou sobre a dor à escuta da psicologia e ao EMDR, que ajuda a cuidar das marcas que experiências difíceis deixam no corpo, para você reencontrar qualidade de vida, com leveza, no seu dia a dia.</p>
       <div class="ctas h-in">
         <a class="btn btn-primary mag" href="https://wa.me/5562999732644" target="_blank" rel="noopener" data-msg="Olá, Dra. Magda! Vim pelo site e gostaria de agendar uma consulta.">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.4a.6.6 0 0 0 0-.5c-.1-.1-.7-1.6-.9-2.2s-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5c0 1.5 1 2.9 1.2 3.1s2 3.2 5 4.4a16 16 0 0 0 1.7.6 4 4 0 0 0 1.8.1 3 3 0 0 0 2-1.4 2.4 2.4 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.4Z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.1 8.1 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
@@ -596,8 +599,8 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
       <h2 class="h2 split">A dor já ocupou espaço demais na sua <em>rotina</em>.</h2>
       <p class="lead" data-rv>E, muitas vezes, quem está de fora não enxerga o quanto ela pesa.</p>
       <figure class="ident-photo">
-        <img src="img/dor-rotina.webp" alt="Mulher sentada na cama ao acordar, com a mão no pescoço dolorido" loading="lazy" width="1100" height="825">
-        <figcaption>Acordar já cansada também é sinal.</figcaption>
+        <img src="img/dor-rotina.webp" alt="Mulher de olhos fechados, com os dedos nas têmporas por causa da dor de cabeça" loading="lazy" width="1137" height="853">
+        <figcaption>Quando a dor vira rotina, ela merece cuidado.</figcaption>
       </figure>
     </div>
     <div>
@@ -660,7 +663,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
         <defs><path id="circ" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs>
         <text><textPath href="#circ">qualidade de vida ✦ leveza ✦ bem-estar ✦ acolhimento ✦</textPath></text>
       </svg>
-      <img src="img/magda-girassois.webp" alt="Magda Matheus sorrindo em um campo de girassóis" loading="lazy" width="350" height="460">
+      <img src="img/magda-lotus.webp" alt="Magda Matheus segurando uma flor de lótus de cristal nas mãos" loading="lazy" width="640" height="640">
     </div>
     <p class="quote" id="quote">"Minha missão é ajudar pessoas a reencontrarem qualidade de vida, mesmo diante dos desafios e da <em>dor</em>."</p>
     <div class="sig" data-rv>Magda Matheus</div>
@@ -681,9 +684,9 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
       </div>
       <ul class="creds" data-rv>
         <li><b>Psicóloga</b>CRP 09/21500</li>
-        <li><b>Anestesiologista</b>CRM-GO 6996</li>
         <li><b>Terapeuta EMDR</b>Abordagem para traumas</li>
         <li><b>Dor crônica e fibromialgia</b>Foco de atuação</li>
+        <li><b>Anestesiologista</b>CRM-GO 6996</li>
       </ul>
       <div class="sig" data-rv>Magda Matheus</div>
       <a class="btn btn-primary mag" data-rv href="https://wa.me/5562999732644" target="_blank" rel="noopener" data-msg="Olá, Dra. Magda! Vim pelo site e gostaria de agendar uma conversa.">Agendar uma conversa</a>
@@ -900,7 +903,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
     <div class="big" aria-hidden="true">Corpo e mente, um só cuidado.</div>
     <div class="foot-grid">
       <div>
-        <a href="#inicio" class="brand"><img src="img/lotus.png" alt="" width="113" height="98"><span><b>Magda Matheus</b><small>Psicóloga · Anestesiologista</small></span></a>
+        <a href="#inicio" class="brand"><img src="img/lotus.png" alt="" width="113" height="98"><span><b>Magda Matheus</b><small>Psicóloga · Terapeuta EMDR · Anestesiologista</small></span></a>
         <p>Cuidado integral da dor crônica e da fibromialgia. Presencial em Goiânia e online.</p>
       </div>
       <div>
@@ -1107,7 +1110,7 @@ html:not(.js) .preloader,.no-anim .preloader{display:none}
       .from('.ident-photo img', { scale: 1.18, duration: 1.8, ease: 'power3.out' }, 0)
       .from('.ident-photo figcaption', { opacity: 0, y: 12, duration: .8 }, .9);
   }
-  gsap.from('.about-photos .seal', { rotate: -120, duration: 1.6, ease: 'power3.out', scrollTrigger: { trigger: '.about-photos', start: 'top 70%', once: true } });
+  gsap.fromTo('.about-photos .seal img', { rotate: -120 }, { rotate: 0, duration: 1.6, ease: 'power3.out', scrollTrigger: { trigger: '.about-photos', start: 'top 70%', once: true } });
 
   /* ---------- missão: fundo + citação palavra por palavra ---------- */
   gsap.fromTo('.mission-bg', { yPercent: -8 }, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.mission', start: 'top bottom', end: 'bottom top', scrub: true } });
